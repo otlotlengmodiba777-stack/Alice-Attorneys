@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Booking | Alice Van der Merwe Attorneys</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="house" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+<symbol id="family" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 2-5 4-5s4 2 4 5"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></symbol>
+<symbol id="car" viewBox="0 0 24 24"><path d="M3 14l2-6h14l2 6v4H3zM3 14h18M7 18v2M17 18v2"/></symbol>
+<symbol id="scales" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16M4 7l-3 7a3 3 0 006 0zM20 7l-3 7a3 3 0 006 0z" transform="translate(1 0) scale(.92)"/></symbol>
+<symbol id="coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5h4.5a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3H15"/></symbol>
+<symbol id="court" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M3 10l9-6 9 6"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+</defs></svg>
+<div class="top"><span>Call us: <a href="tel:0674014959">067 401 4959</a></span><span>Email: <a href="mailto:alice@avdmattorneys.co.za">alice@avdmattorneys.co.za</a></span></div>
+<header><nav>
+<a class="logo" href="index.html"><i>AV</i>Alice Van der Merwe Attorneys</a>
+<a class="l" href="index.html">Home</a><a class="l" href="services.html">Our Services</a><a class="l" href="team.html">Our Team</a><a class="l on" href="booking.html">Booking</a><a class="l" href="contact.html">Contact Us</a>
+</nav></header>
+<main>
+
+<section id="v-book">
+<div class="pagehead"><div class="wrap"><div class="kick">Booking</div><h1>Make a booking.</h1></div></div>
+<div class="wrap" style="max-width:700px">
+<div class="steps"><span id="s1" class="on">1. Your details</span><span id="s2">2. Consultation fee</span><span id="s3">3. Confirm on WhatsApp</span></div>
+<div id="step1"><form id="f">
+<div class="row"><label>Full name<input name="name" required autocomplete="name"></label><label>Cell number<input name="phone" type="tel" required autocomplete="tel"></label></div>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label>Type of matter<select name="matter"><option>Property transfer</option><option>Divorce / family law</option><option>Maintenance or custody</option><option>Domestic violence</option><option>Road Accident Fund / personal injury</option><option>Wills and estates</option><option>Debt collection</option><option>Criminal matter</option><option>Business or employment</option><option>Other</option></select></label>
+<div class="row"><label>Preferred date<input name="date" type="date" required></label><label>Preferred time<select name="time"><option>08:30</option><option>10:00</option><option>11:30</option><option>13:30</option><option>15:00</option></select></label></div>
+<label>Consultation type<select name="mode"><option>In person (Krugersdorp)</option><option>Phone call</option><option>Video call</option></select></label>
+<label>Briefly describe your matter<textarea name="msg" rows="4"></textarea></label>
+<p class="note">Your details are used only to arrange your consultation. Please don’t share sensitive documents here.</p>
+<div><button class="btn" type="submit">Continue</button></div></form></div>
+<div id="step2" style="display:none"><div class="card"><h3>Consultation fee</h3><p id="sum"></p><p><b>Amount: R[fee set by the firm]</b></p>
+<p class="note">Prototype: at launch this opens a secure hosted checkout (for example PayFast or Ozow, card and instant EFT).</p>
+<button class="btn" id="pay">Pay securely</button><button class="btn ghost" id="skip">Pay at the office</button></div></div>
+<div id="step3" style="display:none"><div class="card"><h3>Almost done</h3><p id="paid"></p><p>Send your booking request to the firm on WhatsApp to confirm your slot.</p>
+<a class="btn wa" id="wa" target="_blank" rel="noopener" href="#">Send via WhatsApp</a></div></div><p>&nbsp;</p></div>
+</section>
+
+</main>
+<a class="wafab" href="https://wa.me/27674014959" target="_blank" rel="noopener">WhatsApp us</a>
+<footer><div class="wrap"><div class="grid">
+<div><h3>About Us</h3><p>A small Roodepoort and Krugersdorp firm offering property, family, claims and litigation services, one-on-one.</p></div>
+<div><h3>Contact Us</h3><p>067 401 4959<br>alice@avdmattorneys.co.za<br>Unit 11, 268 Voortrekker Street, Monument Arch, Krugersdorp</p></div>
+<div><h3>Navigation</h3><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Our Services</a></li><li><a href="team.html">Our Team</a></li><li><a href="booking.html">Make a Booking</a></li><li><a href="contact.html">Contact Us</a></li></ul></div></div>
+<div class="copy">© 2026 Alice Van der Merwe Attorneys · LPC 15664 · This website is general information and not legal advice.</div></div></footer>
+
+<script src="booking.js"> var data=null;
+function step(n){[1,2,3].forEach(function(i){document.getElementById("step"+i).style.display=i===n?"block":"none";document.getElementById("s"+i).classList.toggle("on",i<=n)})}
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+data=Object.fromEntries(new FormData(e.target).entries());
+document.getElementById("sum").textContent=data.matter+" on "+data.date+" at "+data.time+" ("+data.mode+")";step(2)});
+function finish(paid){
+var t="Hi, I’d like to book a consultation.\nName: "+data.name+"\nCell: "+data.phone+"\nEmail: "+(data.email||"-")+"\nMatter: "+data.matter+"\nDate: "+data.date+" at "+data.time+"\nType: "+data.mode+"\nDetails: "+(data.msg||"-")+"\nFee: "+(paid?"paid online":"will pay at the office");
+document.getElementById("wa").href="https://wa.me/27674014959?text="+encodeURIComponent(t);
+document.getElementById("paid").textContent=paid?"Payment step complete (demo).":"No problem, you can pay at the office.";step(3)}
+document.getElementById("pay").onclick=function(){finish(true)};
+document.getElementById("skip").onclick=function(){finish(false)};</script>
+</body>
+</html>
